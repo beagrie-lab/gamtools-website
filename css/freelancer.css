@@ -179,6 +179,15 @@ section h2 {
     font-size: 3em;
 }
 
+section#publications a,
+section#publications a:hover,
+section#publications a:focus,
+section#publications a:active,
+section#publications a.active {
+    outline: 0;
+    color: #2c3e50;
+}
+
 section.success {
     color: #fff;
     background: #18bc9c;
@@ -272,6 +281,19 @@ section.success a.active {
     border: solid 2px #fff !important;
     color: #18bc9c !important;
     background: #fff !important;
+}
+
+.btn-paper {
+    border: solid 2px #ccc !important;
+    background: #ccc !important;
+}
+
+.btn-paper:hover,
+.btn-paper:focus,
+.btn-paper:active,
+.btn-paper.active {
+    border: solid 2px #eee !important;
+    background: #eee !important;
 }
 
 .btn-outline {
